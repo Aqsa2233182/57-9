@@ -1,103 +1,79 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
+    <section>
+      {/* Hero Section */}
+      <div className="relative">
+        <img
+          src="maliks.jpg"
+          alt="AI Hero"
+          className="w-normal h-50 object-cover brightness-90"
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+        <div className="absolute inset-0 flex flex-col justify-center items-center text-center text-white px-6">
+          <h1 className="text-5xl font-bold mb-4 drop-shadow-lg">
+            Futuristic AI & Technology Hub
+          </h1>
+          <p className="text-xl mb-6 drop-shadow-md">
+            Discover innovations in AI, robotics, and cutting-edge tech shaping our future.
+          </p>
+          <button className="bg-yellow-400 text-purple-900 font-semibold px-6 py-3 rounded-lg shadow-lg hover:bg-yellow-300 transition duration-300">
+            Explore Innovations
+          </button>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </div>
+
+      {/* Features Section */}
+      <div id="features" className="max-w-6xl mx-auto px-6 py-16 text-center">
+        <h2 className="text-4xl font-bold text-purple-800 mb-10">Our Focus Areas</h2>
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="p-6 bg-white rounded-2xl shadow-lg hover:shadow-2xl border hover:border-yellow-400 transition duration-300">
+            <h3 className="text-2xl font-semibold mb-2">Artificial Intelligence</h3>
+            <p className="text-gray-700">Machine learning, neural networks, and AI solutions for modern problems.</p>
+          </div>
+          <div className="p-6 bg-white rounded-2xl shadow-lg hover:shadow-2xl border hover:border-yellow-400 transition duration-300">
+            <h3 className="text-2xl font-semibold mb-2">Robotics & Automation</h3>
+            <p className="text-gray-700">Next-gen robots and automation technologies for industries.</p>
+          </div>
+          <div className="p-6 bg-white rounded-2xl shadow-lg hover:shadow-2xl border hover:border-yellow-400 transition duration-300">
+            <h3 className="text-2xl font-semibold mb-2">Future Tech</h3>
+            <p className="text-gray-700">Emerging technologies shaping the world of tomorrow.</p>
+          </div>
+        </div>
+      </div>
+
+      {/* Projects Section */}
+      <div id="projects" className="bg-gradient-to-r from-purple-50 to-pink-50 py-16">
+        <div className="max-w-6xl mx-auto px-6 text-center">
+          <h2 className="text-4xl font-bold text-purple-800 mb-10">Recent Projects</h2>
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="p-4 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+              <img src="https://source.unsplash.com/300x200/?robotics,ai" alt="Project 1" className="rounded mb-2 w-full"/>
+              <h4 className="font-semibold text-lg">AI Robotics Lab</h4>
+              <p className="text-sm text-gray-700">Innovative robotic solutions powered by AI.</p>
+            </div>
+            <div className="p-4 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+              <img src="https://source.unsplash.com/300x200/?machine-learning,tech" alt="Project 2" className="rounded mb-2 w-full"/>
+              <h4 className="font-semibold text-lg">Machine Learning Projects</h4>
+              <p className="text-sm text-gray-700">Smart AI models for predictive and analytical solutions.</p>
+            </div>
+            <div className="p-4 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300">
+              <img src="https://source.unsplash.com/300x200/?ai,technology" alt="Project 3" className="rounded mb-2 w-full"/>
+              <h4 className="font-semibold text-lg">Futuristic Tech Demos</h4>
+              <p className="text-sm text-gray-700">Showcasing next-gen technology for modern industries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Contact Section */}
+      <div id="contact" className="max-w-6xl mx-auto px-6 py-16 text-center">
+        <h2 className="text-4xl font-bold text-purple-800 mb-6">Contact Us</h2>
+        <p className="text-gray-700 mb-6">
+          Interested in AI and technology innovations? Reach out to collaborate or learn more.
+        </p>
+        <button className="bg-yellow-400 text-purple-900 font-semibold px-6 py-3 rounded-lg shadow-lg hover:bg-yellow-300 transition duration-300">
+          Get in Touch
+        </button>
+      </div>
+    </section>
   );
 }
